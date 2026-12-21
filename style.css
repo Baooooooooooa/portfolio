@@ -1,0 +1,16 @@
+/* ページ全体の基本デザイン */
+body {
+  background-color: #f5f5f5; /* 背景色：薄いグレー */
+  color: #333333; /* 文字色：濃いグレー */
+  font-family: sans-serif; /* 書体：ゴシック系 */
+  text-align: center; /* 配置：中央揃え */
+}
+/* 見出しのデザイン */
+h1 {
+  color: #2563eb; /* 文字色：青 */
+  font-size: 40px; /* 文字サイズ：40px */
+}
+/* 段落のデザイン */
+p {
+  font-size: 18px; /* 文字サイズ：18px */
+}
